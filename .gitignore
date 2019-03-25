@@ -63,3 +63,4 @@ android/app/gradlew.bat
 # Custom
 Pods
 ios/.gems
+config.bat
